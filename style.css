@@ -92,29 +92,30 @@ nav a:hover {
 }
 
 main{
-	background:#FFE0B2;
-	height:800px;
+	background:#f5edd8;
+	height:2000px;
 	margin-top:-82px;
 }
-.menu{
+.textmenu{
 		text-align:center;
 		font-family:Montserrat;
 		font-size:80px;
 		font-weight:bold;
 		padding-top:30px;
 	}
-.menu span){
+.textmenu span){
 		color:#ff7b00;
 	}
-.sousmenu{
+.textsousmenu{
 	text-align:center;
 	color:#8B4513;
 	margin-top:-80px;
 	font-size:20px;
 	font-family:Montserrat;
+	letter-spacing:5px;
 }
 
-main section{
+.menu {
 	display:grid;
 	grid-template-columns:repeat(4, 1fr);
 	justify-content:space-around;
@@ -199,3 +200,65 @@ main section{
 	font-weight:30px;
 }
 
+.vibes{
+	display:flex;
+	
+	
+}
+
+.vibes img{
+	margin-left:50px;
+	width:600px;
+	height:600px;
+	margin-top:100px;
+	border-radius:12px;
+	object-fit:cover;
+	box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+  	
+}
+
+.vibes h1{
+	color:#8B4513;
+	font-size:70px;
+	font-family:Montserrat;
+	margin-top:40px;
+}
+
+.vibesdescription{
+	margin-left:50px;
+	font-family:Montserrat;
+	width:600px;
+	margin-top:60px;
+	line-height: 1.5;
+}
+
+.vibesdescription p span{
+	font-size:25px;
+	color:#ff7b00;
+	font-weight:bold;
+	font-family:Montserrat;
+	
+}
+
+.vibesdescription p:nth-child(4){
+	font-style: italic;
+	color:#ff7b00;
+}
+
+.vibesdescription h1{
+	font-size:20px;
+	font-family:Montserrat;
+	margin-top:-100px;
+	margin-left:-40px;
+	color:#7f0d0f;
+	
+	
+}
+
+
+.vibesdescription h1:nth-of-type(2){
+	font-size:100px;
+	font-family:Montserrat;
+	margin-top:-100px;
+	color:#7f0d0f;
+}
